@@ -3,20 +3,20 @@
 **Imagen en Docker Hub:** https://hub.docker.com/r/nando1098/smart-contract-docker  
 **Descargar:** `docker pull nando1098/smart-contract-docker:1.0`
 
-
 Contrato inteligente `SimpleStorage` (Solidity 0.8.24) con **Hardhat**, empaquetado en Docker para obtener un entorno reproducible.
 
 ## Estructura
 
 ```
 .
-â”œâ”€â”€ contracts/SimpleStorage.sol   # Contrato
-â”œâ”€â”€ test/SimpleStorage.test.js    # Pruebas (Mocha/Chai)
-â”œâ”€â”€ scripts/deploy.js             # Script de despliegue (red local de Hardhat)
-â”œâ”€â”€ hardhat.config.js
-â”œâ”€â”€ package.json                  # Dependencias
-â”œâ”€â”€ Dockerfile
-â””â”€â”€ README.md
+|-- contracts/SimpleStorage.sol   # Contrato
+|-- test/SimpleStorage.test.js    # Pruebas (Mocha/Chai)
+|-- scripts/deploy.js             # Script de despliegue (red local de Hardhat)
+|-- hardhat.config.js
+|-- package.json                  # Dependencias
+|-- Dockerfile
+|-- evidencia/                    # Capturas de build, pruebas y push
+`-- README.md
 ```
 
 ## Requisitos
@@ -55,10 +55,5 @@ docker pull nando1098/smart-contract-docker:1.0
 docker run --rm nando1098/smart-contract-docker:1.0
 ```
 
-Imagen en Docker Hub: https://hub.docker.com/r/nando1098/smart-contract-docker
-
-## Evidencia
-Ver carpeta `evidencia/` (capturas de build, pruebas y push).
-
 ## Seguridad
-El repositorio no contiene credenciales, llaves privadas ni informaciÃ³n sensible.
+El repositorio no contiene credenciales, llaves privadas ni informacion sensible.
